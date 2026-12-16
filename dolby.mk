@@ -22,10 +22,6 @@ PRODUCT_PACKAGES += \
     LunarisDolby \
     XiaomiDolbyResCommon
 
-# Permissions
-PRODUCT_COPY_FILES += \
-    $(DOLBY_PATH)/configs/permissions/privapp-permissions-dolby.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-dolby.xml
-
 # Init script
 PRODUCT_PACKAGES += \
     init.dolby.rc
